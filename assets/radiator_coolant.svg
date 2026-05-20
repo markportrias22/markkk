@@ -1,0 +1,17 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#1a1a2e"/>
+  <text x="100" y="50" font-size="11" fill="#00ccff" text-anchor="middle" font-weight="bold">RADIATOR COOLANT</text>
+  <!-- Container bottle -->
+  <path d="M 75 85 L 70 100 L 70 140 Q 70 155 85 155 L 115 155 Q 130 155 130 140 L 130 100 L 125 85" fill="none" stroke="#00ccff" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Cap -->
+  <rect x="88" y="75" width="24" height="12" fill="#555" stroke="#00ccff" stroke-width="1.5" rx="2"/>
+  <!-- Liquid level -->
+  <path d="M 75 130 L 70 130 L 75 130 Q 75 140 85 140 L 115 140 Q 125 140 130 130 L 125 130" fill="#00ccff" opacity="0.3"/>
+  <!-- Measurement graduations -->
+  <line x1="68" y1="110" x2="60" y2="110" stroke="#00ccff" stroke-width="1.5"/>
+  <text x="55" y="113" font-size="8" fill="#00ccff">F</text>
+  <line x1="68" y1="140" x2="60" y2="140" stroke="#00ccff" stroke-width="1.5"/>
+  <text x="55" y="143" font-size="8" fill="#00ccff">L</text>
+  <!-- Heat indicator symbol -->
+  <path d="M 100 160 L 105 170 M 100 165 L 95 170 M 100 160 L 95 170" stroke="#ff6600" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

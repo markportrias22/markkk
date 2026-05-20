@@ -1,0 +1,15 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#1a1a2e"/>
+  <text x="100" y="50" font-size="14" fill="#00ffff" text-anchor="middle" font-weight="bold">SPARK PLUG</text>
+  <!-- Ceramic insulator -->
+  <rect x="80" y="70" width="40" height="50" fill="#e8e8e8" stroke="#00ffff" stroke-width="2" rx="3"/>
+  <!-- Center electrode -->
+  <rect x="95" y="65" width="10" height="60" fill="#ff6b00" stroke="#ffaa00" stroke-width="1"/>
+  <!-- Ground electrode -->
+  <line x1="90" y1="100" x2="70" y2="110" stroke="#888" stroke-width="3"/>
+  <!-- Hex nut -->
+  <circle cx="100" cy="130" r="12" fill="none" stroke="#00ffff" stroke-width="2"/>
+  <path d="M 88 125 L 100 120 L 112 125 L 112 135 L 100 140 L 88 135 Z" fill="none" stroke="#00ffff" stroke-width="2"/>
+  <!-- Gap indicator -->
+  <circle cx="100" cy="95" r="4" fill="#ffaa00"/>
+</svg>

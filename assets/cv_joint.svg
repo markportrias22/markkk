@@ -1,0 +1,20 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#1a1a2e"/>
+  <text x="100" y="50" font-size="11" fill="#ff00ff" text-anchor="middle" font-weight="bold">CV JOINT BOOT</text>
+  <!-- Shaft -->
+  <line x1="70" y1="115" x2="130" y2="115" stroke="#888" stroke-width="6"/>
+  <!-- Boot bellows - left side -->
+  <path d="M 75 100 Q 75 85 85 85 Q 90 85 90 100" fill="none" stroke="#ff00ff" stroke-width="2.5"/>
+  <path d="M 78 95 Q 80 90 88 90" fill="none" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+  <path d="M 78 105 Q 80 110 88 110" fill="none" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+  <!-- Clamp -->
+  <rect x="72" y="103" width="18" height="6" fill="none" stroke="#ff00ff" stroke-width="1.5" rx="1"/>
+  <!-- Boot bellows - right side -->
+  <path d="M 125 100 Q 125 85 115 85 Q 110 85 110 100" fill="none" stroke="#ff00ff" stroke-width="2.5"/>
+  <path d="M 122 95 Q 120 90 112 90" fill="none" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+  <path d="M 122 105 Q 120 110 112 110" fill="none" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+  <!-- Clamp -->
+  <rect x="110" y="103" width="18" height="6" fill="none" stroke="#ff00ff" stroke-width="1.5" rx="1"/>
+  <!-- Joint ball cage indication -->
+  <circle cx="100" cy="115" r="12" fill="none" stroke="#ff00ff" stroke-width="1" opacity="0.5"/>
+</svg>

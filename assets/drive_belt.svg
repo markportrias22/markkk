@@ -1,0 +1,18 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#1a1a2e"/>
+  <text x="100" y="50" font-size="11" fill="#00ffcc" text-anchor="middle" font-weight="bold">DRIVE BELT</text>
+  <!-- Belt shape -->
+  <ellipse cx="100" cy="115" rx="50" ry="30" fill="none" stroke="#00ffcc" stroke-width="12"/>
+  <!-- Grooves/ribs -->
+  <ellipse cx="100" cy="100" rx="48" ry="25" fill="none" stroke="#222" stroke-width="1.5"/>
+  <ellipse cx="100" cy="115" rx="48" ry="28" fill="none" stroke="#222" stroke-width="1.5"/>
+  <ellipse cx="100" cy="130" rx="48" ry="25" fill="none" stroke="#222" stroke-width="1.5"/>
+  <!-- Cross-section lines -->
+  <line x1="60" y1="95" x2="55" y2="85" stroke="#00ffcc" stroke-width="1.5"/>
+  <line x1="140" y1="95" x2="145" y2="85" stroke="#00ffcc" stroke-width="1.5"/>
+  <line x1="60" y1="135" x2="55" y2="145" stroke="#00ffcc" stroke-width="1.5"/>
+  <line x1="140" y1="135" x2="145" y2="145" stroke="#00ffcc" stroke-width="1.5"/>
+  <!-- Pulley interaction points -->
+  <circle cx="70" cy="80" r="4" fill="none" stroke="#00ffcc" stroke-width="1"/>
+  <circle cx="130" cy="80" r="4" fill="none" stroke="#00ffcc" stroke-width="1"/>
+</svg>

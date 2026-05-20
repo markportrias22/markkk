@@ -1,0 +1,19 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#1a1a2e"/>
+  <text x="100" y="50" font-size="12" fill="#ffaa00" text-anchor="middle" font-weight="bold">OIL FILTER</text>
+  <!-- Canister Body -->
+  <path d="M 65 80 L 135 80 L 135 150 Q 135 155 125 155 L 75 155 Q 65 155 65 150 Z" fill="none" stroke="#ffaa00" stroke-width="2.5"/>
+  <!-- Top Plate / Gasket -->
+  <ellipse cx="100" cy="80" rx="35" ry="8" fill="none" stroke="#ffaa00" stroke-width="2"/>
+  <circle cx="100" cy="80" r="8" fill="none" stroke="#ffaa00" stroke-width="1.5"/>
+  <!-- Grip Ridges -->
+  <line x1="75" y1="95" x2="75" y2="140" stroke="#ffaa00" stroke-width="1.5" opacity="0.4"/>
+  <line x1="87" y1="95" x2="87" y2="140" stroke="#ffaa00" stroke-width="1.5" opacity="0.4"/>
+  <line x1="100" y1="95" x2="100" y2="140" stroke="#ffaa00" stroke-width="1.5" opacity="0.4"/>
+  <line x1="113" y1="95" x2="113" y2="140" stroke="#ffaa00" stroke-width="1.5" opacity="0.4"/>
+  <line x1="125" y1="95" x2="125" y2="140" stroke="#ffaa00" stroke-width="1.5" opacity="0.4"/>
+  <!-- Flow Indicator -->
+  <path d="M 100 125 L 100 110 M 96 114 L 100 110 L 104 114" stroke="#ffaa00" stroke-width="1.5" fill="none"/>
+  <!-- Subtle technical dashed lines -->
+  <rect x="70" y="88" width="60" height="60" fill="none" stroke="#ffaa00" stroke-width="1" stroke-dasharray="3,3" opacity="0.2"/>
+</svg>
